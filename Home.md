@@ -159,7 +159,7 @@ The algorithm designer speculates that pbRand1032 is as good as SHA256 and that 
 
 It might be almost as good to replace…
 
-`seed[3] += seed[0]; seed[3] ^= rol(seed[2],1);'
+`seed[3] += seed[0]; seed[3] ^= rol(seed[2],1);`
 …with…
 `seed[3] += rol(seed[0],1);'
 
